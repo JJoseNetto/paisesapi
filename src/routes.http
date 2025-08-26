@@ -1,0 +1,25 @@
+### Avaliar País
+POST http://localhost:3000/paises/avaliar
+Content-Type: application/json
+
+{
+    "codigo": "EUA",
+    "nome": "Estados Unidos",
+    "voto": "curti"
+}
+
+###
+GET http://localhost:3000/paises/top10
+Content-Type: application/json
+
+###
+GET http://localhost:3000/paises/brasil
+Content-Type: application/json
+
+###
+GET http://localhost:3000/paises/avaliacoes
+Content-Type: application/json
+
+###
+GET http://localhost:3000/paises/avaliacoes/brasil
+Content-Type: application/json
